@@ -25,17 +25,7 @@ class LoginFragment : Fragment() {
         val loginButton = view.findViewById<Button>(R.id.loginButton)
         val registerLink = view.findViewById<TextView>(R.id.registerLink)
 
-        loginButton.setOnClickListener {
-            // Handle login button click
-        }
 
-        registerLink.setOnClickListener {
-            // Switch to register tab
-        }
-
-        forgotPasswordTextView.setOnClickListener {
-            // Handle forgot password
-        }
 
         return view
     }

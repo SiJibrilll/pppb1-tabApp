@@ -27,13 +27,9 @@ class RegisterFragment : Fragment() {
         val loginLink = view.findViewById<TextView>(R.id.loginLink)
 
         registerButton.setOnClickListener {
-            // Navigate to Welcome Activity
+
             val intent = Intent(activity, WelcomeActivity::class.java)
             startActivity(intent)
-        }
-
-        loginLink.setOnClickListener {
-            // Switch to login tab
         }
 
         return view
